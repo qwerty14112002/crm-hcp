@@ -87,6 +87,7 @@ export default function LogInteractionScreen() {
         height: '100%',
         maxHeight: '100%',
         overflow: 'hidden',
+       minHeight: 0,
       }}>
 
         {/* LEFT — Form */}
@@ -363,8 +364,10 @@ export default function LogInteractionScreen() {
         </div>
 
         {/* RIGHT — Chat */}
+         <div style={{ height: '100%', minHeight: 0, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
         <ChatPanel />
       </div>
+</div>
     </>
   );
 }
